@@ -179,6 +179,12 @@ Backend: `https://csb-phi.vercel.app` (HTTPS, port 443). Authentication via **Be
 > [!NOTE]
 > Note that the "economics conditions" page, only appear if we tick the "yes" case in "rights granted" page.
 
+#### Decrypt window
+
+<p align="center">
+  <img src="imgs/decrypt_window.png" alt="3D">
+</p>
+
 ![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 ### 👨‍💻 Authors and Contributors
